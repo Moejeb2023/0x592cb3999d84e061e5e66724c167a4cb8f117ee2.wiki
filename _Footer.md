@@ -1,0 +1,1 @@
+[![Run test suite](https://github.com/w3c/feedvalidator/actions/workflows/test.yml/badge.svg)](https://github.com/w3c/feedvalidator/actions/workflows/test.yml)
